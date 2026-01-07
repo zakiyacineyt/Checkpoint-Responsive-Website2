@@ -1,0 +1,45 @@
+/* Global */
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+img { object-fit: cover; }
+
+/* Restaurant hero */
+.hero {
+  min-height: 60vh;
+  background-image: url('https://images.unsplash.com/photo-1509482560494-4126f6b9f30d?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=ef1a5ac5b6a8bb5c3c6d9e7a0b2f2c6d');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.hero-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.45); }
+.hero .container { z-index: 2; }
+
+/* Travel hero uses a different image and color */
+.travel-hero {
+  min-height: 60vh;
+  background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=8f3e3b9a3f6b4c8e9f2a7e5c7b2d1a4b');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+/* Slightly darker overlay for the travel hero to improve contrast */
+.travel .hero-overlay { background: rgba(0,0,0,0.55); }
+/* Travel button style */
+.travel .btn-primary { background-color: #0066cc; border-color: #005bb5; }
+
+/* Cards */
+.card-img-top { height: 220px; }
+
+/* Small tweaks */
+.restaurant .btn-warning { background-color: #ffcc4d; border-color: #ffcc4d; }
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .card-img-top { height: 180px; }
+  .hero, .travel-hero { min-height: 45vh; }
+}
+
+/* Utility z-index */
+.z-2 { z-index: 2; }
+
+/* Footer link hover */
+footer a:hover { text-decoration: none; opacity: 0.85; }

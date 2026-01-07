@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GlobeTrotter — Agence de Voyage</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body class="travel">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">GlobeTrotter</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navTour">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navTour">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tours">Circuits</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero- travel-hero d-flex align-items-center text-center text-white">
+      <div class="hero-overlay"></div>
+      <div class="container position-relative z-2">
+        <h1 class="display-4 fw-bold">Explorez le Monde avec GlobeTrotter</h1>
+        <p class="lead">Des circuits soigneusement conçus pour des expériences inoubliables.</p>
+        <a href="#destinations" class="btn btn-primary btn-lg">Voir les destinations</a>
+      </div>
+    </header>
+
+    <!-- Destinations -->
+    <section id="destinations" class="py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center">Destinations populaires</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="card h-100">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7f5ef3b62c8e0b1cd3d2fa4f00a4b3d2" class="card-img-top" alt="Plage">
+              <div class="card-body">
+                <h5 class="card-title">Bali, Indonésie</h5>
+                <p class="card-text">Plages paradisiaques, rizières et temples mystiques.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100">
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=19c7e6baf2d0f1f13a4f2db2419de3e1" class="card-img-top" alt="Montagne">
+              <div class="card-body">
+                <h5 class="card-title">Alpes suisses</h5>
+                <p class="card-text">Randonnées, panoramas et villages pittoresques.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100">
+              <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=5c28f3d17a2a4f83b5a0c6baa1d1f3b8" class="card-img-top" alt="Ville">
+              <div class="card-body">
+                <h5 class="card-title">Kyoto, Japon</h5>
+                <p class="card-text">Temples historiques, jardins et culture traditionnelle.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Tours / Accordion -->
+    <section id="tours" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="mb-4 text-center">Nos Circuits</h2>
+        <div class="accordion" id="toursAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                Circuit Aventure en Islande
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#toursAccordion">
+              <div class="accordion-body">
+                Découvrez paysages volcaniques, geysers et chutes d’eau. <a href="#">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                Escapade culturelle au Japon
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+              <div class="accordion-body">
+                Temples, gastronomie et traditions locales. <a href="#">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                Circuit Relax à Bali
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+              <div class="accordion-body">
+                Plages, spas et détente pour se ressourcer. <a href="#">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center">Contactez GlobeTrotter</h2>
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8">
+            <form onsubmit="event.preventDefault(); alert('Merci ! Nous avons bien reçu votre demande.');">
+              <div class="mb-3">
+                <label for="name" class="form-label">Nom</label>
+                <input type="text" class="form-control" id="name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+              </div>
+              <div class="mb-3">
+                <label for="interest" class="form-label">Destination d'intérêt</label>
+                <select id="interest" class="form-select">
+                  <option>Bali</option>
+                  <option>Islande</option>
+                  <option>Japon</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Envoyer</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div>© 2026 GlobeTrotter. Tous droits réservés.</div>
+        <div>
+          <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

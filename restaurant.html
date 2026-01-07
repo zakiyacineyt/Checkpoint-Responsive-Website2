@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Le Délicieux — Restaurant</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body class="restaurant">
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">Le Délicieux</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero d-flex align-items-center text-center text-white">
+      <div class="hero-overlay"></div>
+      <div class="container position-relative z-2">
+        <h1 class="display-4 fw-bold">Bienvenue chez Le Délicieux</h1>
+        <p class="lead">Savourez la cuisine artisanale, préparée avec amour.</p>
+        <a href="#menu" class="btn btn-warning btn-lg">Voir le menu</a>
+      </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center">Notre Menu</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1604908554022-32b2a6f0e6b5?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=10e8fbc4f45fa4b08dd2c3f98f0a4b10" class="card-img-top" alt="Plat 1">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Filet de saumon rôti</h5>
+                <p class="card-text">Saumon frais rôti, servi avec légumes de saison et sauce citronnée.</p>
+                <div class="mt-auto fw-bold">€18.50</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1608755890029-2b1fb2b2c1b8?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=24d47b8ad3de7b5b8324a0f4a1fcd3a5" class="card-img-top" alt="Plat 2">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Risotto aux champignons</h5>
+                <p class="card-text">Risotto crémeux parfumé au parmesan et champignons sauvages.</p>
+                <div class="mt-auto fw-bold">€14.00</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3f8f37b80a7f7a8b3b0e3ad0a1f24c20" class="card-img-top" alt="Plat 3">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Burger gourmet</h5>
+                <p class="card-text">Steak haché, cheddar affiné, oignons caramélisés et frites maison.</p>
+                <div class="mt-auto fw-bold">€12.50</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-12 col-md-6">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=5dd2b0d09c2f4c8a8b1b5b2c3a1bd4e6" class="img-fluid rounded shadow" alt="Notre restaurant">
+          </div>
+          <div class="col-12 col-md-6 mt-4 mt-md-0">
+            <h3>À propos de nous</h3>
+            <p>Le Délicieux est un restaurant familial qui propose des plats faits maison, préparés à partir d’ingrédients locaux et de saison. Notre équipe vous accueille dans une atmosphère chaleureuse et conviviale. Nous sommes fiers de notre engagement pour la qualité et le service.</p>
+            <p><span class="badge bg-warning text-dark">Ambiance conviviale</span> <span class="badge bg-secondary">Produits locaux</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center">Contactez-nous</h2>
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8">
+            <form onsubmit="event.preventDefault(); alert('Merci! Nous avons reçu votre message.');">
+              <div class="mb-3">
+                <label for="name" class="form-label">Nom</label>
+                <input type="text" class="form-control" id="name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark">Envoyer</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div>© 2026 Le Délicieux. Tous droits réservés.</div>
+        <div>
+          <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white me-2"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
